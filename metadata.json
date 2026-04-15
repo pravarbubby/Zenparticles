@@ -1,0 +1,6 @@
+{
+  "name": "Particle Shape Simulator",
+  "description": "An interactive, lightweight particle simulator where particles form shapes and react to cursor movements with smooth trails and glow effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
